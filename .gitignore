@@ -1,0 +1,17 @@
+# Backend .gitignore
+/vendor/
+.env
+.env.local
+.env.example
+/bootstrap/cache/
+/storage/logs/
+*.log
+.DS_Store
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
